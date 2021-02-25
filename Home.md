@@ -1,6 +1,6 @@
 # How to install
 1. Install the [.NET Framework 4.7.2 Runtime](https://dotnet.microsoft.com/download/dotnet-framework/net472) if you don't have it already.
-2. Head over to [releases](https://github.com/Razzmatazzz/ValheimSaveShield/releases) and grab the latest version.
+2. [Download the latest version](https://github.com/Razzmatazzz/ValheimSaveShield/releases/latest).
 3. Unzip the app files wherever you want.
 4. Run ValheimSaveShield.exe
 
