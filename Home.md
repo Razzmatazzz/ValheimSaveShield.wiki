@@ -1,7 +1,8 @@
 # How to install
-1. Head over to [releases](https://github.com/Razzmatazzz/ValheimSaveShield/releases) and grab the latest version.
-2. Unzip the app files wherever you want.
-3. Run ValheimSaveShield.exe
+1. Install the [.NET Framework 4.7.2 Runtime](https://dotnet.microsoft.com/download/dotnet-framework/net472) if you don't have it already.
+2. Head over to [releases](https://github.com/Razzmatazzz/ValheimSaveShield/releases) and grab the latest version.
+3. Unzip the app files wherever you want.
+4. Run ValheimSaveShield.exe
 
 # How to use
 When you run VSS, it automatically monitors your Valheim saves for changes and then makes a backup of new saves. If you need to restore a backup, just select it in the list, click the restore button (the loopy arrow in the screenshot), and it will be restored to your active Valheim save folder.
