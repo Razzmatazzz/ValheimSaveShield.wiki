@@ -5,13 +5,13 @@
 4. Run ValheimSaveShield.exe
 
 # How to use
-When you run VSS, it automatically monitors your Valheim saves for changes and then makes a backup of new saves. If you need to restore a backup, just select it in the list, click the restore button (the loopy arrow in the screenshot), and it will be restored to your active Valheim save folder.
+When you run VSS, it automatically monitors your Valheim saves for changes and then makes a backup of new saves. If you need to restore a backup, just select it in the list, right-click it, click the restore option, and it will be restored to your active Valheim save folder.
 
 ![](https://raw.githubusercontent.com/Razzmatazzz/ValheimSaveShield/main/images/main_interface.png)
 
-When you launch the app, you'll see this list of the current save backups (you won't have any backups at first). The "Label" to the name of the character/world save plus some digits. You can change the label by double-clicking in that cell and typing in something new. The "Keep" column is to mark particular backup saves that you want to keep so they aren't automatically deleted when the maximum number of backup saves is reached. The "Active" column indicates if a backup is also a currently active game save.
+When you launch the app, you'll see this list of the current save backups (you won't have any backups at first). The "Label" to the name of the character/world save plus some digits. You can change the label by double-clicking in that cell and typing in something new. The "Keep" column is to mark particular backup saves that you want to keep so they aren't automatically deleted when the maximum number of backup saves is reached. The "Active" column indicates if a backup is also a currently active game save. The right-click menu also includes options for deleting backups and viewing world maps for world saves.
 
-The green icon in the bottom left indicates that the latest saves are backed up. The "Backup" button at the top (disk icon) is enabled whenever one or more of the game's active saves are not backed up. The "Restore" button (looping arrow icon) is enabled when a backup is selected that is not the active save. Clicking Restore will copy the currently selected backup to the game's active game save folder. If you right-click a backup, you get the option to delete the backup.
+The green icon in the bottom left indicates that the latest saves are backed up. The save icon next to it is enabled whenever one or more of the game's active saves are not backed up.
 
 ![](https://raw.githubusercontent.com/Razzmatazzz/ValheimSaveShield/main/images/settings.png)
 
