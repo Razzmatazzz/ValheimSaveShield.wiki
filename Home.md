@@ -22,4 +22,4 @@ You can also choose where your Valheim saves are kept and your backup saves shou
 The "Create log file" button just creates a log file in the app folder that contains the output from the "Log" tab in the app. Mostly only useful for bug tracking if something's causing the app to crash. The "Automatically check for update" option causes the app to check for a new version when it is started. You can also check manually by clicking the button.
 
 # How to update
-When you download a new version from the [https://github.com/Razzmatazzz/ValheimSaveShield/releases](releases page), put all the files from the .zip archive in the same folder you currently have VSS installed, overwriting all existing files. Installing to a different folder will likely reset all your settings to default.
+When you download a new version from the [releases page](https://github.com/Razzmatazzz/ValheimSaveShield/releases), put all the files from the .zip archive in the same folder you currently have VSS installed, overwriting all existing files. Installing to a different folder will likely reset all your settings to default.
